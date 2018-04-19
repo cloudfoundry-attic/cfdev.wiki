@@ -17,6 +17,40 @@ Every usage event that we capture will include these eight data points.  When th
 - Operating System
 - Build
 
+
+**Event**
+
+The event data point is collected to understand what and how cli commands are being used.  We only capture events if they are entered by a user or when they encounter an error with the tool.  The following user events are captured:
+
+- Begin Start - When a user runs `$ cf dev start`
+- Start Finish - When `$ cf dev start` finishes starting up
+- Error - When a user encounters an error while using the tool
+- Stop - When a user runs `$ cf dev stop`
+- Uninstall - When a user uninstalls the cf cli plugin by running `$ cf plugin-uninstall dev`
+
+**Data**
+
+Anonymous metadata associated with events
+
+**Timestamp**
+
+The UTC timestamp when the event occurred.
+
+**ID**
+
+A cryptographically (SHA256) anonymous and unique ID for a machine. This metric will not be published.
+
+**Operating System**
+
+The operating system where the event occurred.
+
+  **Build**
+
+  The build of the cli tool in which the event occurred.
+
+
+
+
 ## Collection of Data
 We will be collecting data locally and periodically sending it to a public data store.  If telemetry is turned off, no attempt to capture or send data will be made.
 
