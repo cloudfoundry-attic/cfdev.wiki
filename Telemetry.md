@@ -16,3 +16,12 @@ Every usage event that we capture will include these eight data points.  When th
 - Anonymous ID
 - Operating System
 - Build
+
+## Collection of Data
+We will be collecting data locally and periodically sending it to a public data store.  If telemetry is turned off, no attempt to capture or send data will be made.
+
+## Use of Data
+Our goal is to use this data to better understand how our users use the product.  We are not using it to track user behavior.  We plan to release aggregate usage statistics the the developer community every quarter so users can get a better understand of how the tool is being used in the community.
+
+## Storage of Data
+This data is stored in a public data store that is accessible to all Cloud Foundry Foundation members on [Amazon S3](https://s3.console.aws.amazon.com/s3/buckets/cfdev-analytics-prod/?region=us-east-1&tab=overview#) . Data will be stored for up to five years to allow us to run historical analysis on usage trends in the developer community.
