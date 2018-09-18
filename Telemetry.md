@@ -27,6 +27,7 @@ The event data point is collected to understand what and how cli commands are be
 - Error - When a user encounters an error while using the tool
 - Stop - When a user runs `$ cf dev stop`
 - Uninstall - When a user uninstalls the cf cli plugin by running `$ cf plugin-uninstall dev`
+- App Created - When a user pushes an app using `$ cf push <app name>`
 
 **Data**
 
