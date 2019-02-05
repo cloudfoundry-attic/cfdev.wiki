@@ -36,7 +36,7 @@ The event data point is collected to understand what and how cli commands are be
 - Org Created - When a user creates an org using `$ cf create-org <org name>`
 - Space Created - When a user creates a space using `$ cf create-space <space name>`
 - User Created - When a user creates a user using `$ cf create-user <username> <password>`
-- Bosh - When a user accesses the BOSH director using `$ cf bosh`
+- Bosh - When a user accesses the BOSH director using `$ cf dev bosh`
 - Telemetry Off - When a user turns telemetry off using `$ cf dev telemetry --off`
 
 **Data**
