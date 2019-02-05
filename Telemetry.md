@@ -70,4 +70,4 @@ Our goal is to use this data to better understand how our users use the product.
 ## Storage of Data
 This data is stored in a data store that is accessible to all Cloud Foundry Foundation members on [Amazon S3](https://s3.console.aws.amazon.com/s3/buckets/cfdev-analytics-prod/?region=us-east-1&tab=overview#) . Data will be stored for up to five years to allow us to run historical analysis on usage trends in the developer community.
 
-To request access to this data please email ssisil@pivotal.io
+To request access to this data please email sdawson@pivotal.io
