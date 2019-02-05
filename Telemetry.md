@@ -30,9 +30,9 @@ The event data point is collected to understand what and how cli commands are be
 - App Created - When a user pushes an app using `$ cf push <app name>`
 - Route Created - When a user creates a route using `$ cf create-route <route name>`
 - Deployed Service - When a user deploys a service after start using `$ cf deploy-service <service name>`
-- Service Created - When a user creates a service instance using `$ cf create-service <service instance name>`
+- Service Created - When a user creates a service instance using `$ cf create-service <service plan> <service instance name>`
 - User Provided Service Created - When a user creates a user provided service using `$ cf create-user-provided-service <service name>`
-- App Bound To Service - When a user binds an app to a service using `$ cf bind-service <app name> <service name>`
+- App Bound To Service - When a user binds an app to a service using `$ cf bind-service <app name> <service instance name>`
 - App Restage - When a user restages an app using `$ cf restage <app name>`
 - Org Created - When a user creates an org using `$ cf create-org <org name>`
 - Space Created - When a user creates a space using `$ cf create-space <space name>`
