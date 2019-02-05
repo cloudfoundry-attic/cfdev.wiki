@@ -33,6 +33,7 @@ The event data point is collected to understand what and how cli commands are be
 - Service Created - When a user creates a service instance using `$ cf create-service <service instance name>`
 - User Provided Service Created - When a user creates a user provided service using `$ cf create-user-provided-service <service name>`
 - App Bound To Service - When a user binds an app to a service using `$ cf bind-service <app name> <service name>`
+- App Restage - When a user restages an app using `$ cf restage <app name>`
 - Org Created - When a user creates an org using `$ cf create-org <org name>`
 - Space Created - When a user creates a space using `$ cf create-space <space name>`
 - User Created - When a user creates a user using `$ cf create-user <username> <password>`
