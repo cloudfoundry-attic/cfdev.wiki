@@ -22,12 +22,21 @@ Every usage event that we capture will include these eight data points.  When th
 
 The event data point is collected to understand what and how cli commands are being used.  We only capture events if they are entered by a user or when they encounter an error with the tool.  The following user events are captured:
 
-- Begin Start - When a user runs `$ cf dev start`
+- Start Begin - When a user runs `$ cf dev start`
 - Start Finish - When `$ cf dev start` finishes starting up
 - Error - When a user encounters an error while using the tool
 - Stop - When a user runs `$ cf dev stop`
 - Uninstall - When a user uninstalls the cf cli plugin by running `$ cf plugin-uninstall dev`
 - App Created - When a user pushes an app using `$ cf push <app name>`
+- Route Created - When a user creates a route using `$ cf create-route <route name>`
+- Service Created - When a user creates a service instance using `$ cf create-service <service name>`
+- User Provided Service Created - When a user creates a user provided service using `$ cf create-user-provided-service <service name>`
+- App Bound To Service - When a user binds an app to a service using `$ cf bind-service <app name> <service name>`
+- Org Created - When a user creates an org using `$ cf create-org <org name>`
+- Space Created - When a user creates a space using `$ cf create-space <space name>`
+- User Created - When a user creates a user using `$ cf create-user <username> <password>`
+- Bosh - When a user accesses the BOSH director using `$ cf bosh`
+- Telemetry Off - When a user turns telemetry off using `$ cf dev telemetry --off`
 
 **Data**
 
