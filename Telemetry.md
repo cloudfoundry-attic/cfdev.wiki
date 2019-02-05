@@ -26,7 +26,7 @@ The event data point is collected to understand what and how cli commands are be
 - Start Finish - When `$ cf dev start` finishes starting up
 - Error - When a user encounters an error while using the tool
 - Stop - When a user runs `$ cf dev stop`
-- Uninstall - When a user uninstalls the cf cli plugin by running `$ cf plugin-uninstall dev`
+- Uninstall - When a user uninstalls the cf cli plugin by running `$ cf plugin-uninstall cfdev`
 - App Created - When a user pushes an app using `$ cf push <app name>`
 - Route Created - When a user creates a route using `$ cf create-route <route name>`
 - Service Created - When a user creates a service instance using `$ cf create-service <service name>`
