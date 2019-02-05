@@ -23,7 +23,7 @@ Every usage event that we capture will include these eight data points.  When th
 The event data point is collected to understand what and how cli commands are being used.  We only capture events if they are entered by a user or when they encounter an error with the tool.  The following user events are captured:
 
 - Start Begin - When a user runs `$ cf dev start`
-- Start Finish - When `$ cf dev start` finishes starting up
+- Start End - When cf dev is finished starting
 - Error - When a user encounters an error while using the tool
 - Stop - When a user runs `$ cf dev stop`
 - Uninstall - When a user uninstalls the cf cli plugin by running `$ cf uninstall-plugin cfdev`
